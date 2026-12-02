@@ -145,7 +145,6 @@ copy. The decoder emits zero-based `pattern-00.bin` etc. For example:
 ./build/core/po33_decode_capture test-bank.wav decoded-test
 ./build/core/po33_encode_capture decoded-test/frame.bin dry.wav
 ./build/core/po33_encode_capture decoded-test/frame.bin scratch-window.wav \
-  --pattern 0 decoded-test/pattern-00.bin \
   --pattern-byte 0 1026 0xaa --pattern-byte 0 1027 0xaa \
   --pattern-byte 0 1028 0xaa --pattern-byte 0 1029 0xaa
 ```
